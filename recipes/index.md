@@ -2,7 +2,7 @@
 title: Recipes
 description: ''
 published: true
-date: '2026-11-19T00:26:22.511Z'
+date: '2026-11-30T00:47:11.626Z'
 tags: []
 editor: markdown
 dateCreated: '2025-04-06T13:13:30.067Z'
@@ -74,6 +74,7 @@ dateCreated: '2025-04-06T13:13:30.067Z'
 * [Singapore Noodles](/recipes/dinners/singapore-noodles.md)
 * [Homemade Baked Beans with Bacon](https://www.recipetineats.com/homemade-baked-beans-bacon-southern-style/)
 * [Sesame Ginger Chickpeas](/recipes/dinners/sesame-ginger-chickpeas.md)
+* [Creamy French Onion Tortellini](/recipes/dinners/creamy-french-onion-tortellini.md)
 
 ## Sides
 
