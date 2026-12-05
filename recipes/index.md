@@ -2,7 +2,7 @@
 title: Recipes
 description: ''
 published: true
-date: '2026-11-30T00:47:11.626Z'
+date: '2026-12-05T14:35:34.753Z'
 tags: []
 editor: markdown
 dateCreated: '2025-04-06T13:13:30.067Z'
@@ -103,6 +103,7 @@ dateCreated: '2025-04-06T13:13:30.067Z'
 * [Holiday Guacamole](/recipes/snacks/holiday-guacamole.md)
 * [Tamarind Sauce](/recipes/snacks/tamarind-sauce.md)
 * [4-Ingredient Single Serve Protein Brownie](/recipes/snacks/4-ingredient-protein-brownie.md)
+* [2-Minute Brownie](/recipes/snacks/2-minute-brownie.md)
 
 ## Drinks
 
