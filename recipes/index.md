@@ -2,7 +2,7 @@
 title: Recipes
 description: ''
 published: true
-date: '2026-12-05T14:35:34.753Z'
+date: '2026-12-19T14:44:33.030Z'
 tags: []
 editor: markdown
 dateCreated: '2025-04-06T13:13:30.067Z'
@@ -94,6 +94,7 @@ dateCreated: '2025-04-06T13:13:30.067Z'
 * [Gluten-free Cinnabon Copycat](https://recreatinghappiness.com/breakfast-recipes/gluten-free-cinnabon-copycat-cinnamon-roll-recipe-updated-and-now-easier-to-make/)
 * [Imperial Tart Squares](/recipes/desserts/imperial-tart-squares.md)
 * [Apple Crisp](/recipes/desserts/apple-crisp.md)
+* [Fudgy Sweet Potato Brownies](/recipes/desserts/fudgy-sweet-potato-brownies.md)
 
 ## Snacks
 
