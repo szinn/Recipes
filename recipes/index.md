@@ -2,7 +2,7 @@
 title: Recipes
 description: ''
 published: true
-date: '2026-12-19T14:44:33.030Z'
+date: '2026-12-31T12:27:15.587Z'
 tags: []
 editor: markdown
 dateCreated: '2025-04-06T13:13:30.067Z'
@@ -75,6 +75,7 @@ dateCreated: '2025-04-06T13:13:30.067Z'
 * [Homemade Baked Beans with Bacon](https://www.recipetineats.com/homemade-baked-beans-bacon-southern-style/)
 * [Sesame Ginger Chickpeas](/recipes/dinners/sesame-ginger-chickpeas.md)
 * [Creamy French Onion Tortellini](/recipes/dinners/creamy-french-onion-tortellini.md)
+* [Old-Fashioned Beef Barley Soup](/recipes/dinners/old-fashioned-beef-barley-soup.md)
 
 ## Sides
 
